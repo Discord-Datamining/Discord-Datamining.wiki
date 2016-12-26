@@ -115,8 +115,6 @@
 |`SEARCH_STILL_INDEXING_HINT: "We have found {count, plural, =0 {no results} one {{count} result} other {{count} results}} so far. This server is still indexing and might take a bit if its large."`|`SEARCH_STILL_INDEXING_HINT: "{count, plural, =0 {No results} one {{count} result} other {{count} results}} indexed so far. Weâ€™re still indexing older messages."`|
 |`SEARCH_ANSWER_HAS: "link, embed or attachment"`|`SEARCH_ANSWER_HAS: "link, embed or file"`|
 |`SEARCH_ANSWER_HAS_ATTACHMENT: "attachment"`|`SEARCH_ANSWER_HAS_ATTACHMENT: "file"`|
-|``|``|
-
 
 ## New User Settings Section
 * `PREMIUM: null` (Known as `Nitro`)
