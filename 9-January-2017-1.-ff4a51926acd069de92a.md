@@ -17,3 +17,13 @@
 |---------------------------|------------------------------|
 |`ADD_FRIEND_SUCCESS: "Success! Your friend request to **{discordTag}** is being escorted by the most elite Discord samurai."`|`ADD_FRIEND_SUCCESS: "Success! Your friend request to **!!{discordTag}!!** is being escorted by the most elite Discord samurai."`|
 |`ADD_FRIEND_ERROR_INVALID_DISCORD_TAG: "**{discordTag}** has hired a samurai to slay all friend requests. You'll have to ask them to add you."`|`ADD_FRIEND_ERROR_INVALID_DISCORD_TAG: "**!!{discordTag}!!** has hired a samurai to slay all friend requests. You'll have to ask them to add you."`|
+
+## Console (ctrl + shift + i) Changes
+* `localStorage` can no longer be used in the console.
+* New popups telling you not to randomly run code in the console.
+
+## Screenshots of Changes
+* Console Changes. First image depicts the `localStorage` variable no longer working. Second image is the popups about randomly running code.
+
+![LOCALSTORAGE](http://i.imgur.com/DrgyPTg.png)
+![POPUPS](http://i.imgur.com/QIxGOuv.png)
