@@ -2,6 +2,9 @@
 
 **Keep in mind that this page is a work in progress, changes are being made constantly.**
 
+## Build Version Changed (obviously ;)!)
+* `17088` -> `17139`
+
 ## New Strings
 * `BUNDLE_READY_TITLE: "Augment Complete"`
 * `BUNDLE_READY_BODY: "Restart Discord for some improvements!"`
