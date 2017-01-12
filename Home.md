@@ -16,7 +16,7 @@ If a diff during a build change happens to be too big, I tend to note down a sum
 |04 January 2017|[1f568b5801ebc8f5adcc](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-04-1.-1f568b5801ebc8f5adcc)|Reddit and Twitter can now be connected from within the client|
 |04 January 2017|[b3d1bdfb87d503975d1b](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-04-2.-b3d1bdfb87d503975d1b)|Nitro `Since` Date Added|
 |6 January 2017|[4aad9ccfe5a10e5f2a1b](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-06-1.-4aad9ccfe5a10e5f2a1b)|Changes to Desktop Notifications (assumed)|
-|9 January 2017|[ff4a51926acd069de92a](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-09-1.-ff4a51926acd069de92a)|<ul><li>Console Changes (`localStorage` gone and new popups to not run code from other users)</li></ul>|
+|9 January 2017|[ff4a51926acd069de92a](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-09-1.-ff4a51926acd069de92a)|Console Changes (`localStorage` gone and new popups to not run code from other users)|
 |10 January 2017|[e3fd9fbf409c538b6c81](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-10-1.-e3fd9fbf409c538b6c81)|New Translations Strings added to various languages, bringing them up to speed with English|
 |10 January 2017|[b66dc8fbebaf2ba72439](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-10-2.-b66dc8fbebaf2ba72439)|Linux Stable Build Released|
 |11 January 2017|[f379c1327df731e59738](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-11-1.-f379c1327df731e59738)|Quickswitcher added (developer-only)|
