@@ -3,3 +3,21 @@ Welcome to the Discord-Datamining wiki!
 If a diff during a build change happens to be too big, I tend to note down a summarized form of the changes on seperate pages found on the right side of the wiki.
 
 **Note: Keep in mind that changelogs are posted in the following format: \[yyyy mm dd x. hash\] (where x = order number of release of the day).**
+
+|Date of Release|Hash|Notable Changes|
+|---------------------------|------------------------------|------------------------------|
+|21 December 2016|[ced997097f067a231e64](https://github.com/DJScias/Discord-Datamining/wiki/2016-12-21-1.-ced997097f067a231e64)|Improvements to the search system in regards to indexing|
+|22 December 2016|[4133efe1694ad190db59](https://github.com/DJScias/Discord-Datamining/wiki/2016-12-22-1.-4133efe1694ad190db59)|<ul><li>Initial Release of Discord Nitro</li><li>Supported for animated avatars, Global Emojis and bigger File Uploads (Nitro Features)</li></ul>|
+|22 December 2016|[2467ea7beed931194b02](https://github.com/DJScias/Discord-Datamining/wiki/2016-12-22-2.-2467ea7beed931194b02)|Minor Hotfix, removal of JPG saving as WEBP.|
+|22 December 2016|[0da66baae3ec9e8bc569](https://github.com/DJScias/Discord-Datamining/wiki/2016-12-22-3.-0da66baae3ec9e8bc569)|New Article Links added in regards to Search|
+|24 December 2016|[cbcc4d7f0d032c8af057](https://github.com/DJScias/Discord-Datamining/wiki/2016-12-24-1.-cbcc4d7f0d032c8af057)|New isEmojiFiltered function|
+|24 December 2016|[326f4873d48e0e2ddaee](https://github.com/DJScias/Discord-Datamining/wiki/2016-12-24-2.-326f4873d48e0e2ddaee)|Minor hotfix, code refactoring|
+|29 December 2016|[17b49a9d05ecb2de92db](https://github.com/DJScias/Discord-Datamining/wiki/2016-12-29-1.-17b49a9d05ecb2de92db)|`MANAGE_EMOJIS` and `ADD_REACTIONS` permissions were added to the permission array|
+|04 January 2017|[1f568b5801ebc8f5adcc](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-04-1.-1f568b5801ebc8f5adcc)|Reddit and Twitter can now be connected from within the client|
+|04 January 2017|[b3d1bdfb87d503975d1b](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-04-2.-b3d1bdfb87d503975d1b)|Nitro `Since` Date Added|
+|6 January 2017|[4aad9ccfe5a10e5f2a1b](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-06-1.-4aad9ccfe5a10e5f2a1b)|Changes to Desktop Notifications (assumed)|
+|9 January 2017|[ff4a51926acd069de92a](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-09-1.-ff4a51926acd069de92a)|<ul><li>Console Changes (`localStorage` gone and new popups to not run code from other users)</li></ul>|
+|10 January 2017|[e3fd9fbf409c538b6c81](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-10-1.-e3fd9fbf409c538b6c81)|New Translations Strings added to various languages, bringing them up to speed with English|
+|10 January 2017|[b66dc8fbebaf2ba72439](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-10-2.-b66dc8fbebaf2ba72439)|Linux Stable Build Released|
+|11 January 2017|[f379c1327df731e59738](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-11-1.-f379c1327df731e59738)|Quickswitcher added (developer-only)|
+|12 January 2017|[97262192b826f86b724f](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-12-1.-97262192b826f86b724f)|Quickswitcher removed|
