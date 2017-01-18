@@ -21,3 +21,4 @@ If a diff during a build change happens to be too big, I tend to note down a sum
 |10 January 2017|[b66dc8fbebaf2ba72439](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-10-2.-b66dc8fbebaf2ba72439)|Linux Stable Build Released|
 |11 January 2017|[f379c1327df731e59738](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-11-1.-f379c1327df731e59738)|Quickswitcher added (developer-only)|
 |12 January 2017|[97262192b826f86b724f](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-12-1.-97262192b826f86b724f)|Quickswitcher removed|
+|13 January 2017|[50adc77343397dc0ba83](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-13-1.-50adc77343397dc0ba83)|Quickswitcher re-added (developer-only) + some changes|
