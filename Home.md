@@ -4,6 +4,8 @@ If a diff during a build change happens to be too big, I tend to note down a sum
 
 **Note: Keep in mind that changelogs are posted in the following format: \[yyyy mm dd x. hash\] (where x = order number of release of the day).**
 
+**Note2: Some builds won't have separate wiki pages in case they're just one single little addition (that I don't have access to sometimes, since developer-only).**
+
 |Date of Release|Hash|Notable Changes|
 |---------------------------|------------------------------|------------------------------|
 |21 December 2016|[ced997097f067a231e64](https://github.com/DJScias/Discord-Datamining/wiki/2016-12-21-1.-ced997097f067a231e64)|Improvements to the search system in regards to indexing|
