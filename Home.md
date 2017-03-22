@@ -25,5 +25,6 @@ If a diff during a build change happens to be too big, I tend to note down a sum
 |12 January 2017|[97262192b826f86b724f](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-12-1.-97262192b826f86b724f)|Quickswitcher removed|
 |13 January 2017|[50adc77343397dc0ba83](https://github.com/DJScias/Discord-Datamining/wiki/2017-01-13-1.-50adc77343397dc0ba83)|Quickswitcher re-added (developer-only) + some changes|
 |16 February 2017|1bb08998baf8a4ce9ec0|Quick Switcher live on Canary|
+|17 March 2017|867ee34f09577b19df62|Very small change, "Keybinds Settings" renamed to "Keybind Settings" in Voice @ Settings|
 |21 March 2017|241037c790de78001989|Experimental Video Chatting added for Developers-only|
 |21 March 2017|1a2e329208d186ad0a40|(Very) Experimental Channel and Server Settings revamp added for Developers-only|
