@@ -9,7 +9,7 @@ If a diff during a build change happens to be too big, I tend to note down a sum
 |Date of Release|Hash|Notable Changes|
 |---------------------------|------------------------------|------------------------------|
 |21 December 2016|[ced997097f067a231e64](https://github.com/DJScias/Discord-Datamining/wiki/2016-12-21-1.-ced997097f067a231e64)|Improvements to the search system in regards to indexing|
-|22 December 2016|[4133efe1694ad190db59](https://github.com/DJScias/Discord-Datamining/wiki/2016-12-22-1.-4133efe1694ad190db59)|<ul><li>Initial Release of Discord Nitro</li><li>Supported for animated avatars, Global Emojis and bigger File Uploads (Nitro Features)</li></ul>|
+|22 December 2016|[4133efe1694ad190db59](https://github.com/DJScias/Discord-Datamining/wiki/2016-12-22-1.-4133efe1694ad190db59)|<ul><li>Initial Release of Discord Nitro</li><li>Support for animated avatars, Global Emojis and bigger File Uploads (Nitro Features)</li></ul>|
 |22 December 2016|[2467ea7beed931194b02](https://github.com/DJScias/Discord-Datamining/wiki/2016-12-22-2.-2467ea7beed931194b02)|Minor Hotfix, removal of JPG saving as WEBP.|
 |22 December 2016|[0da66baae3ec9e8bc569](https://github.com/DJScias/Discord-Datamining/wiki/2016-12-22-3.-0da66baae3ec9e8bc569)|New Article Links added in regards to Search|
 |24 December 2016|[cbcc4d7f0d032c8af057](https://github.com/DJScias/Discord-Datamining/wiki/2016-12-24-1.-cbcc4d7f0d032c8af057)|New isEmojiFiltered function|
