@@ -29,3 +29,4 @@ If a diff during a build change happens to be too big, I tend to note down a sum
 |21 March 2017|241037c790de78001989|Experimental Video Chatting added for Developers-only|
 |21 March 2017|1a2e329208d186ad0a40|(Very) Experimental Channel and Server Settings revamp added for Developers-only|
 |21 March 2017|5068bf058bf4cc12957c|Audit Logs tab added in revamped Server Settings. Developer-only|
+|22 March 2017|b318a93ca7c1e3dab1a1|New `SYSTEM_MESSAGE_GUILD_MEMBER_JOIN` variation messages|
