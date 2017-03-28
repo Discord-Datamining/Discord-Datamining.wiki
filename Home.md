@@ -31,3 +31,4 @@ If a diff during a build change happens to be too big, I tend to note down a sum
 |21 March 2017|5068bf058bf4cc12957c|Audit Logs tab added in revamped Server Settings. Developer-only|
 |22 March 2017|[b318a93ca7c1e3dab1a1](https://github.com/DJScias/Discord-Datamining/commit/dd602a8d104a1c1a14615ead3edd9f7bc547b860#diff-9f382d7d806e59665f26f3de0ffcfb41L79752)|New `SYSTEM_MESSAGE_GUILD_MEMBER_JOIN` variation messages|
 |25 March 2017|[3f75edc80353e812442a](https://github.com/DJScias/Discord-Datamining/wiki/2017-03-25-1.-3f75edc80353e812442a)|Lots of code for audit logs, including text variables. Also UI for screensharing and webcam settings.|
+|27 March 2017|[92368c00e3534550e506](https://github.com/DJScias/Discord-Datamining/wiki/2017-03-27-1.-92368c00e3534550e506)|Lots of code in regards to the new Server Settings and some more work on Audit Logs. Developer-only!|
