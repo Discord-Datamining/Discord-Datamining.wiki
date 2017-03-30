@@ -32,3 +32,7 @@ If a diff during a build change happens to be too big, I tend to note down a sum
 |22 March 2017|[b318a93ca7c1e3dab1a1](https://github.com/DJScias/Discord-Datamining/commit/dd602a8d104a1c1a14615ead3edd9f7bc547b860#diff-9f382d7d806e59665f26f3de0ffcfb41L79752)|New `SYSTEM_MESSAGE_GUILD_MEMBER_JOIN` variation messages|
 |25 March 2017|[3f75edc80353e812442a](https://github.com/DJScias/Discord-Datamining/wiki/2017-03-25-1.-3f75edc80353e812442a)|Lots of code for audit logs, including text variables. Also UI for screensharing and webcam settings.|
 |27 March 2017|[92368c00e3534550e506](https://github.com/DJScias/Discord-Datamining/wiki/2017-03-27-1.-92368c00e3534550e506)|Lots of code in regards to the new Server Settings and some more work on Audit Logs. Developer-only!|
+|28 March 2017|[91dbf9a082b840100749](https://github.com/DJScias/Discord-Datamining/commit/f027ddf2504632540cab50b68e27268d280e1721#commitcomment-21542457)|Addition of the Safety Boost features part 1. Screenshot of the privacy settings can be found [here](http://i.scias.net/58dbe4edaa902.png).|
+|28 March 2017|40bc81699020efc54f93|Hotfix, too small to diff.|
+|28 March 2017|345d826fdc5f5535a286|Hotfix, too small to diff.|
+|29 March 2017|[afef98cb79f1875a251c](https://github.com/DJScias/Discord-Datamining/wiki/2017-03-29-1.-afef98cb79f1875a251c)|Addition of the [Server-Based Explicit Content Filter](http://i.imgur.com/qstXAXJ.png).|
