@@ -36,3 +36,4 @@ If a diff during a build change happens to be too big, I tend to note down a sum
 |28 March 2017|40bc81699020efc54f93|Hotfix, too small to diff.|
 |28 March 2017|345d826fdc5f5535a286|Hotfix, too small to diff.|
 |29 March 2017|[afef98cb79f1875a251c](https://github.com/DJScias/Discord-Datamining/wiki/2017-03-29-1.-afef98cb79f1875a251c)|Addition of the [Server-Based Explicit Content Filter](http://i.imgur.com/qstXAXJ.png).|
+|11 April 2017|[7abe282db5b2c760febf ](https://github.com/DJScias/Discord-Datamining/commit/a0027b98450cba36be44613adfa93fd727b7a25b#commitcomment-21722806)|Adds the `Report Experiment` to the experiment options for Developers. This feature is related to the new Safety Boost additions that have yet to release.|
