@@ -4,7 +4,7 @@ If a diff during a build change happens to be too big, I tend to note down a sum
 
 **Note: Keep in mind that changelogs are posted in the following format: \[yyyy mm dd x. hash\] (where x = order number of release of the day).**
 
-**Note2: Some builds won't have separate wiki pages in case they're just one single little addition (that I don't have access to sometimes, since developer-only).**
+**Note 2: Some builds won't have separate wiki pages in case they're just one single little addition (that I don't have access to sometimes, since developer-only).**
 
 |Date of Release|Hash|Notable Changes|
 |---------------------------|------------------------------|------------------------------|
